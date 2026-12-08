@@ -1,0 +1,273 @@
+/* =========================================
+   ALBERTO WATCH COMPANY - CSS3 STYLESHEET
+   ========================================= */
+
+:root {
+  --bg-primary: #0b0d12;
+  --bg-secondary: #12151d;
+  --bg-card: #181c27;
+  --gold: #d4af37;
+  --gold-light: #e7c65a;
+  --text-main: #f5f7fa;
+  --text-muted: #9aa2b1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* Helpers */
+.text-gold {
+  color: var(--gold) !important;
+}
+
+.bg-dark-alt {
+  background-color: var(--bg-secondary);
+}
+
+.text-muted-light {
+  color: var(--text-muted);
+}
+
+.tracking-wide {
+  letter-spacing: 0.14em;
+}
+
+.max-w-600 {
+  max-width: 600px;
+}
+
+.py-6 {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+/* Top Announcement Bar */
+.top-bar {
+  background-color: #131722;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+/* Navbar */
+.main-nav {
+  background-color: rgba(11, 13, 18, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.85rem 0;
+}
+
+.brand-box {
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid var(--gold);
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  border-radius: 4px;
+}
+
+.nav-link {
+  color: var(--text-muted) !important;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  transition: color 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--gold) !important;
+}
+
+/* Buttons */
+.btn-gold {
+  background-color: var(--gold);
+  color: #0b0d12;
+  font-weight: 600;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  transition: all 0.25s ease;
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-light);
+  border-color: var(--gold-light);
+  color: #0b0d12;
+  transform: translateY(-2px);
+}
+
+.btn-outline-light-custom {
+  color: var(--text-main);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-light-custom:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* Hero Section */
+.hero-section {
+  background: radial-gradient(circle at 80% 25%, rgba(212, 175, 55, 0.12), transparent 55%);
+}
+
+.hero-tag {
+  background-color: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: var(--gold);
+  padding: 0.35rem 0.85rem;
+  border-radius: 3px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.hero-img-card img {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.hero-price-tag {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  background-color: rgba(18, 21, 29, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 0.85rem 1.1rem;
+  border-radius: 6px;
+}
+
+/* Watch Cards */
+.watch-card {
+  background-color: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.watch-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(212, 175, 55, 0.45);
+}
+
+.watch-img-wrap,
+.watch-spec-box {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #1b202e 0%, #0f1219 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.watch-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.watch-card:hover .watch-img-wrap img {
+  transform: scale(1.05);
+}
+
+.watch-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: rgba(11, 13, 18, 0.85);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: var(--gold);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: 3px;
+  z-index: 2;
+}
+
+/* Craftsmanship Boxes */
+.info-box {
+  background-color: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #07080c;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-list a {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-list a:hover {
+  color: var(--gold);
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.social-icon:hover {
+  background-color: var(--gold);
+  color: #0b0d12;
+}
+
+/* Modal & Form Controls */
+.custom-modal {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.custom-input {
+  background-color: #10131a;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--text-main);
+}
+
+.custom-input:focus {
+  background-color: #10131a;
+  color: var(--text-main);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.18);
+}
+
+/* Responsive Tweaks */
+@media (max-width: 576px) {
+  .hero-price-tag {
+    position: static;
+    margin-top: 0.75rem;
+  }
+}
